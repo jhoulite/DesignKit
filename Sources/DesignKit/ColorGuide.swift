@@ -19,4 +19,11 @@ public extension ShapeStyle where Self == Color {
     static var defaultEntertainmentIconPrimary: Color { Color(.defaultEntertainmentIconPrimary) }
     static var defaultFoodIconPrimary: Color { Color(.defaultFoodIconPrimary) }
     static var defaultTransportationIconPrimary: Color { Color(.defaultTransportationIconPrimary) }
+
+//    APP Default Background
+    static var appBackground: Color { Color(.appBackground) }
+    
+//    row Background
+    static var rowBackground: Color { Color(.rowBackground) }
+    
 }
