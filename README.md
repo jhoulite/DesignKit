@@ -7,6 +7,8 @@ It includes:
 - **Tokens:** spacing, colors (with light and dark mode), and typography
 - **Components:** `CategoryIcon`
 
+![Expense list in light and dark mode](Images/light-dark.png)
+
 
 ## Why
 
